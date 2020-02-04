@@ -1,19 +1,29 @@
 ## High-Level Concept/Design
 
-### Working Title
-Your game’s title should communicate the gameplay and the style of the game
+### Game Title
+_Your game’s title should communicate the gameplay and the style of the game_
+
+The title of the game was decided to be called **Headshot**. It is a simple and straightforward title that would hint potential players that it is some sort of an arcade shooter, but not reveal too much as the potential player would lose curiosity.
 
 ### Concept Statement
-The game in a tweet: one or two sentences at most that say what the game is and why it’s fun.
+_The game in a tweet: one or two sentences at most that say what the game is and why it’s fun._
+
+A browser-based shooter with an arcade-like aesthetic.
 
 ### Genre(s)
-Single genre is clearer but often less interesting. Genre combinations can be risky. Beware of ‘tired’ genres.
+_A Single genre is clearer but often less interesting. Genre combinations can be risky. Beware of ‘tired’ genres._
+
+_**Casual, Arcade, Shooter, Top-Down**_
 
 ### Target Audience
-Motivations and relevant interests; potentially age, gender, etc.; and the desired ESRB rating for the game.
+_Motivations and relevant interests; potentially age, gender, etc.; and the desired ESRB rating for the game._
+
+In hindsight, anyone who can navigate his/her way through a web browser can play the game. But the main target audience would be the _**average college student/working-class citizen**_ who would like to take a quick break from work.
 
 ### Unique Selling Points
-Critically important. What makes your game stand out? How is it different from all other games?
+_Critically important. What makes your game stand out? How is it different from all other games?_
+
+Since the game is planned to be browser-based, the main unique selling point would be accessibility. All the player has to do is to go to a specific URL from any desktop device and jump right into the game without the need of any game-clients or user account. This will be an ideal scenario for the target audience.
 
 ## Product Design
 
@@ -39,7 +49,7 @@ How long to first-playable? How long to complete the game? Major risks?
 
 ### Core Loops
 How do game objects and the player’s actions form loops? Why is this engaging? How does this support
-player goals? What emergent results do you expect/hope to see? If F2P, where are the monetization points?
+the player's goals? What emergent results do you expect/hope to see? If F2P, where are the monetization points?
 
 ### Objectives and Progression
 How does the player move through the game, literally and figuratively, from tutorial to end? What are their
@@ -53,4 +63,4 @@ player interact with?
 ### Interactivity
 How are different kinds of interactivity used? (Action/Feedback, ST Cog, LT Cog, Emotional, Social, Cultural)
 What is the player doing moment-by-moment? How does the player move through the world? How does
-physics/combat/etc. work? A clear, professional-looking sketch of the primary game UX is helpful.
+physics/combat/etc work? A clear, professional-looking sketch of the primary game UX is helpful.
