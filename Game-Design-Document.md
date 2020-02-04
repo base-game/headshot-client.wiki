@@ -3,7 +3,7 @@
 ### Game Title
 _Your game’s title should communicate the gameplay and the style of the game_
 
-The title of the game was decided to be called **Headshot**. It is a simple and straightforward title that would hint potential players that it is some sort of an arcade shooter, but not reveal too much as the potential player would lose curiosity.
+The title of the game is decided to be called **Headshot**. It is a simple and straightforward title that would hint potential players that the game is a form of an arcade shooter, but not reveal too much as the potential player would lose curiosity. The short title also makes it much easier for players to remember.
 
 ### Concept Statement
 _The game in a tweet: one or two sentences at most that say what the game is and why it’s fun._
@@ -13,23 +13,23 @@ A browser-based shooter with an arcade-like aesthetic.
 ### Genre(s)
 _A Single genre is clearer but often less interesting. Genre combinations can be risky. Beware of ‘tired’ genres._
 
-_**Casual, Arcade, Shooter, Top-Down**_
+_**Casual | Arcade | Shooter | Top-Down**_
 
 ### Target Audience
 _Motivations and relevant interests; potentially age, gender, etc.; and the desired ESRB rating for the game._
 
-In hindsight, anyone who can navigate his/her way through a web browser can play the game. But the main target audience would be the _**average college student/working-class citizen**_ who would like to take a quick break from work.
+In hindsight, anyone who can navigate his/her way through a web browser can play the game. But the main target audience would be the _**average college student/working-class citizen**_ who would like to take a quick break from work. The game is meant to be played in short bursts rather than getting a player to play for long time periods.
 
 ### Unique Selling Points
 _Critically important. What makes your game stand out? How is it different from all other games?_
 
-Since the game is planned to be browser-based, the main unique selling point would be accessibility. All the player has to do is to go to a specific URL from any desktop device and jump right into the game without the need of any game-clients or user account. This will be an ideal scenario for the target audience.
+Since the game is planned to be browser-based, the main unique selling point would be accessibility. All the player has to do is to go to a specific URL from any desktop device and jump right into the game without the need of any game-clients or user account. This will be an ideal scenario for the desired target audience.
 
 ## Product Design
 
 ### Player Experience & Game POV
-Who is the player? What is the setting? What is the fantasy the game grants the player? What emotions do
-you want the player to feel? What keeps the player engaged for the duration of their play?
+_Who is the player? What is the setting? What is the fantasy the game grants the player? What emotions do
+you want the player to feel? What keeps the player engaged for the duration of their play?_
 
 ### Visual and Audio Style
 What is the “look and feel” of the game? How does this support the desired player’s experience? What
