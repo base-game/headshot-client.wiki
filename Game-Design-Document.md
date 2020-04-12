@@ -71,7 +71,7 @@ However, if the game gains more popularity, the monetization method may change t
 PC or mobile? Table or phone? 2D or 3D? Unity or Javascript? How long to make, and how big a team?
 How long to first-playable? How long to complete the game? Major risks?
 
-The core game client will run on a web browser and be developed using the Unity Engine where the 3D assets will be created using Blender 3D. Any back-end API's that are needed for the game client will be developed using Python3 and Flask.
+The core game client will run on a web browser and be developed using the Unity Engine where the 3D assets will be created using Blender 3D. Any back-end API's that are needed for the game client will be developed using Golang.
 
 ## Detailed & Game Systems Design
 
